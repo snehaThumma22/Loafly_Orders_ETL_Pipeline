@@ -22,6 +22,7 @@ def save_order(order_details, currency, retry_count, retry_delay):
             logger.info("Order %s saved successfully with result: %s", order_id, result)
         else:
             failure_count += 1
+            logger.error("Failed to save order %s", order_id)
     logger.info(
         "Loading process completed. Processed: %d, Success: %d, Failures: %d",
         len(order_details), success_count, failure_count
