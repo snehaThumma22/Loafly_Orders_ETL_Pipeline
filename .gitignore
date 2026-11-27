@@ -1,0 +1,7 @@
+.env
+.venv/
+.vscode/
+__pycache__/
+*.log
+!loafly.log
+/test_retry.py
